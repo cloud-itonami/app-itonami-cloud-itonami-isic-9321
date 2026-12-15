@@ -1,0 +1,90 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isic-932-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIsic9321",
+  "ontologySha256": "6dce43d9ba4666e6291d2095a00662cf8434f4243fc1db4de345a0ab6ece84d7",
+  "ontologyMetadataSha256": "7f101bd4c390d5250b139522d989b4efe3cd11e1f8666ceb7da9b9d7e91ebf3a",
+  "sdkTreeSha256": "b4127891aae16d4b5be658c9baaeb95256f4844485362b64d558ecaedd95dc3d",
+  "fileCount": 20,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "d7caad6b5d95c212996359c17f852b1f555cf1b2c0213965c3370d820fdccc67"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "66b18f886c1be7ee5d246045227774ac5f7ca2f8d9dda9b6e8ccf024460d2356"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "7d52da81484a2ed5ecb967cd06663478459d8c1a23cfa7f421a434a16a4ac90b"
+    },
+    {
+      "path": "sdk/ontology/actions/activateParkSafetyGovernor.ts",
+      "sha256": "e95a646e53adad833e6cca8aa943a0a375ef15dc24ceceee72a39d5d4e3351fa"
+    },
+    {
+      "path": "sdk/ontology/actions/authorizeRideReopening.ts",
+      "sha256": "7f098d5040c13cb95f39dad2225a2a2a14eff2c814fc8d5c241a0768e4d37d8e"
+    },
+    {
+      "path": "sdk/ontology/actions/conductJurisdictionAssessment.ts",
+      "sha256": "c60c63495c606298011cd85c6944fb11a7197cf84e51adfe514ca9f4045d1f97"
+    },
+    {
+      "path": "sdk/ontology/actions/initiatePostHoldInspection.ts",
+      "sha256": "695cecf935b8376024194a2c1a029d35126c2b175c10f9831a78121bf7eeb134"
+    },
+    {
+      "path": "sdk/ontology/actions/recordSafetyAuditEntry.ts",
+      "sha256": "f74cae7877591b9fbbb4f01d038e32e1e804e02b4136716ab3bda733679ddbea"
+    },
+    {
+      "path": "sdk/ontology/actions/registerRideIntake.ts",
+      "sha256": "630f0a0d8881f59e25f9950df380c8b85a75248db7e1f058be265fa0b070a4be"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "a052b69400adcc0657a7d3a2ee5fc71049246c16a9d10aabd53b35dd2dc26c5d"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "4cc0df1f39c657de4edd5c5f7d64f50ec383eece8684d2a61a354c0aaefc42da"
+    },
+    {
+      "path": "sdk/ontology/objects/JurisdictionAssessment.ts",
+      "sha256": "835d5908ed3ac737dce15820926c693d00dcb23d9a420ebf5fdc955b3cf4f8ac"
+    },
+    {
+      "path": "sdk/ontology/objects/ParkSafetyGovernor.ts",
+      "sha256": "6fb10ecb8c71b6860a9c76ed1dc401f23f5f19df2cd057d334fc1793c6a3a44f"
+    },
+    {
+      "path": "sdk/ontology/objects/PostHoldInspection.ts",
+      "sha256": "e64f41d47efa7536c4beb6e3972b794beee60de11fc65c3a73abb886c29037f6"
+    },
+    {
+      "path": "sdk/ontology/objects/RideIntakeRecord.ts",
+      "sha256": "5aa9f89906b943c5501d138fdac58673b91cca1d12d69b4f55fbee6df28429ca"
+    },
+    {
+      "path": "sdk/ontology/objects/RideReopeningAuthorization.ts",
+      "sha256": "dafb776ee8fefd9b9832360437e34ca6fa0f8df13569fd3b85a450643d329ad7"
+    },
+    {
+      "path": "sdk/ontology/objects/SafetyAuditLedgerEntry.ts",
+      "sha256": "76bc4713668652ed406f7b2a7aa46389d1218a93b661654a26d8566476431c97"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
