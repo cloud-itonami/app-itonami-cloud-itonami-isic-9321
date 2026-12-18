@@ -1,8 +1,7 @@
 import type { PropertyDef as $PropertyDef } from '@osdk/client';
 import { $osdkMetadata } from '../../OntologyMetadata.js';
 import type { $ExpectedClientVersion } from '../../OntologyMetadata.js';
-import type { ParkSafetyGovernor } from './ParkSafetyGovernor.js';
-import type { JurisdictionAssessment } from './JurisdictionAssessment.js';
+import type { Isic9321ConceptNode } from './Isic9321ConceptNode.js';
 import type {
   PropertyKeys as $PropertyKeys,
   ObjectTypeDefinition as $ObjectTypeDefinition,
@@ -16,28 +15,40 @@ import type {
   SingleLinkAccessor as $SingleLinkAccessor,
 } from '@osdk/client';
 
-export namespace RideIntakeRecord {
+export namespace Isic9321CrosswalkEdge {
   export type PropertyKeys =
+    | 'canonicalTargetId'
+    | 'conceptNodeId'
     | 'createdAt'
+    | 'crosswalkEdgeId'
     | 'egressPermitted'
-    | 'entityId'
     | 'executionMode'
     | 'governanceStatus'
-    | 'installationDate'
-    | 'manufacturerName'
-    | 'operatingCapacity'
-    | 'parkFacilityName'
-    | 'rideIdentifier'
-    | 'rideType'
+    | 'mappingRelation'
+    | 'ontologyVerificationState'
+    | 'repositoryAnchorId'
+    | 'targetConceptCode'
+    | 'targetSchemeCode'
     | 'updatedAt'
     | 'validationDigest';
 
   export interface Links {
-    readonly assessment: JurisdictionAssessment.ObjectSet;
-    readonly governor: ParkSafetyGovernor.ObjectSet;
+    readonly sourceConcept: $SingleLinkAccessor<Isic9321ConceptNode>;
   }
 
   export interface Props {
+    /**
+     *   property status: active
+     *
+     *   display name: 'CanonicalTargetId'
+     */
+    readonly canonicalTargetId: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'ConceptNodeId'
+     */
+    readonly conceptNodeId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -47,15 +58,15 @@ export namespace RideIntakeRecord {
     /**
      *   property status: active
      *
-     *   display name: 'EgressPermitted'
+     *   display name: 'CrosswalkEdgeId'
      */
-    readonly egressPermitted: $PropType['boolean'] | undefined;
+    readonly crosswalkEdgeId: $PropType['string'];
     /**
      *   property status: active
      *
-     *   display name: 'EntityId'
+     *   display name: 'EgressPermitted'
      */
-    readonly entityId: $PropType['string'];
+    readonly egressPermitted: $PropType['boolean'] | undefined;
     /**
      *   property status: active
      *
@@ -71,39 +82,33 @@ export namespace RideIntakeRecord {
     /**
      *   property status: active
      *
-     *   display name: 'InstallationDate'
+     *   display name: 'MappingRelation'
      */
-    readonly installationDate: $PropType['timestamp'] | undefined;
+    readonly mappingRelation: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'ManufacturerName'
+     *   display name: 'OntologyVerificationState'
      */
-    readonly manufacturerName: $PropType['string'] | undefined;
+    readonly ontologyVerificationState: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'OperatingCapacity'
+     *   display name: 'RepositoryAnchorId'
      */
-    readonly operatingCapacity: $PropType['integer'] | undefined;
+    readonly repositoryAnchorId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'ParkFacilityName'
+     *   display name: 'TargetConceptCode'
      */
-    readonly parkFacilityName: $PropType['string'] | undefined;
+    readonly targetConceptCode: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'RideIdentifier'
+     *   display name: 'TargetSchemeCode'
      */
-    readonly rideIdentifier: $PropType['string'] | undefined;
-    /**
-     *   property status: active
-     *
-     *   display name: 'RideType'
-     */
-    readonly rideType: $PropType['string'] | undefined;
+    readonly targetSchemeCode: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -119,35 +124,35 @@ export namespace RideIntakeRecord {
   }
   export type StrictProps = Props;
 
-  export interface ObjectSet extends $ObjectSet<RideIntakeRecord, RideIntakeRecord.ObjectSet> {}
+  export interface ObjectSet extends $ObjectSet<Isic9321CrosswalkEdge, Isic9321CrosswalkEdge.ObjectSet> {}
 
   export type OsdkInstance<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof RideIntakeRecord.Props = keyof RideIntakeRecord.Props,
-  > = $Osdk.Instance<RideIntakeRecord, OPTIONS, K>;
+    K extends keyof Isic9321CrosswalkEdge.Props = keyof Isic9321CrosswalkEdge.Props,
+  > = $Osdk.Instance<Isic9321CrosswalkEdge, OPTIONS, K>;
 
   /** @deprecated use OsdkInstance */
   export type OsdkObject<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof RideIntakeRecord.Props = keyof RideIntakeRecord.Props,
+    K extends keyof Isic9321CrosswalkEdge.Props = keyof Isic9321CrosswalkEdge.Props,
   > = OsdkInstance<OPTIONS, K>;
 }
 
-export interface RideIntakeRecord extends $ObjectTypeDefinition {
+export interface Isic9321CrosswalkEdge extends $ObjectTypeDefinition {
   osdkMetadata: typeof $osdkMetadata;
   type: 'object';
-  apiName: 'RideIntakeRecord';
-  primaryKeyApiName: 'entityId';
+  apiName: 'Isic9321CrosswalkEdge';
+  primaryKeyApiName: 'crosswalkEdgeId';
   primaryKeyType: 'string';
   __DefinitionMetadata?: {
-    objectSet: RideIntakeRecord.ObjectSet;
-    props: RideIntakeRecord.Props;
-    linksType: RideIntakeRecord.Links;
-    strictProps: RideIntakeRecord.StrictProps;
-    requiredProps: 'entityId';
-    apiName: 'RideIntakeRecord';
-    description: 'A registered ride or attraction submitted for safety review within an amusement park or theme park facility.';
-    displayName: 'Ride Intake Record';
+    objectSet: Isic9321CrosswalkEdge.ObjectSet;
+    props: Isic9321CrosswalkEdge.Props;
+    linksType: Isic9321CrosswalkEdge.Links;
+    strictProps: Isic9321CrosswalkEdge.StrictProps;
+    requiredProps: 'crosswalkEdgeId';
+    apiName: 'Isic9321CrosswalkEdge';
+    description: 'Deterministic typed crosswalk link connecting ISIC-9321 concepts to external registries.';
+    displayName: 'ISIC-9321 Crosswalk Edge';
     icon: {
       type: 'blueprint';
       color: '#2D72D2';
@@ -155,19 +160,30 @@ export interface RideIntakeRecord extends $ObjectTypeDefinition {
     };
     implements: [];
     interfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     inverseInterfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     links: {
-      assessment: $ObjectMetadata.Link<JurisdictionAssessment, true>;
-      governor: $ObjectMetadata.Link<ParkSafetyGovernor, true>;
+      sourceConcept: $ObjectMetadata.Link<Isic9321ConceptNode, false>;
     };
     pluralDisplayName: '';
-    primaryKeyApiName: 'entityId';
+    primaryKeyApiName: 'crosswalkEdgeId';
     primaryKeyType: 'string';
     properties: {
+      /**
+       *   property status: active
+       *
+       *   display name: 'CanonicalTargetId'
+       */
+      canonicalTargetId: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'ConceptNodeId'
+       */
+      conceptNodeId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -177,15 +193,15 @@ export interface RideIntakeRecord extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'EgressPermitted'
+       *   display name: 'CrosswalkEdgeId'
        */
-      egressPermitted: $PropertyDef<'boolean', 'nullable', 'single'>;
+      crosswalkEdgeId: $PropertyDef<'string', 'non-nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'EntityId'
+       *   display name: 'EgressPermitted'
        */
-      entityId: $PropertyDef<'string', 'non-nullable', 'single'>;
+      egressPermitted: $PropertyDef<'boolean', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -201,39 +217,33 @@ export interface RideIntakeRecord extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'InstallationDate'
+       *   display name: 'MappingRelation'
        */
-      installationDate: $PropertyDef<'timestamp', 'nullable', 'single'>;
+      mappingRelation: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'ManufacturerName'
+       *   display name: 'OntologyVerificationState'
        */
-      manufacturerName: $PropertyDef<'string', 'nullable', 'single'>;
+      ontologyVerificationState: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'OperatingCapacity'
+       *   display name: 'RepositoryAnchorId'
        */
-      operatingCapacity: $PropertyDef<'integer', 'nullable', 'single'>;
+      repositoryAnchorId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'ParkFacilityName'
+       *   display name: 'TargetConceptCode'
        */
-      parkFacilityName: $PropertyDef<'string', 'nullable', 'single'>;
+      targetConceptCode: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'RideIdentifier'
+       *   display name: 'TargetSchemeCode'
        */
-      rideIdentifier: $PropertyDef<'string', 'nullable', 'single'>;
-      /**
-       *   property status: active
-       *
-       *   display name: 'RideType'
-       */
-      rideType: $PropertyDef<'string', 'nullable', 'single'>;
+      targetSchemeCode: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -247,21 +257,21 @@ export interface RideIntakeRecord extends $ObjectTypeDefinition {
        */
       validationDigest: $PropertyDef<'string', 'nullable', 'single'>;
     };
-    rid: 'ri.RideIntakeRecord';
+    rid: 'ri.Isic9321CrosswalkEdge';
     status: 'ACTIVE';
-    titleProperty: 'entityId';
+    titleProperty: 'crosswalkEdgeId';
     type: 'object';
     visibility: undefined;
   };
 }
 
-export const RideIntakeRecord = {
+export const Isic9321CrosswalkEdge = {
   type: 'object',
-  apiName: 'RideIntakeRecord',
+  apiName: 'Isic9321CrosswalkEdge',
   osdkMetadata: $osdkMetadata,
-  primaryKeyApiName: 'entityId',
+  primaryKeyApiName: 'crosswalkEdgeId',
   primaryKeyType: 'string',
   internalDoNotUseMetadata: {
-    rid: 'ri.RideIntakeRecord',
+    rid: 'ri.Isic9321CrosswalkEdge',
   },
-} satisfies RideIntakeRecord & { internalDoNotUseMetadata: { rid: string } } as RideIntakeRecord;
+} satisfies Isic9321CrosswalkEdge & { internalDoNotUseMetadata: { rid: string } } as Isic9321CrosswalkEdge;
